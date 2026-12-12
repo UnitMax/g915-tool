@@ -150,3 +150,7 @@ lighting effects start at `0xD0`: logo, keys, then the same two for idle. The la
 two bytes are a CRC-CCITT checksum. Before writing, the tool checks the existing
 checksum; afterwards, it reads the sector back and compares it. The keyboard also
 keeps a read-only factory copy of every profile.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
